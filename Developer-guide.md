@@ -10,7 +10,7 @@ Welcome to the reserve-sonic guide developer wiki!
 
 5. Make your modifications, updates and changes and commit.
 
-6. Repeat Step 3 (If there's some conflicts, let the team know about it) 
+6. Repeat Step 2 and 3 (If there's some conflicts, let the team know about it) 
 
 7. Click on push origin
 

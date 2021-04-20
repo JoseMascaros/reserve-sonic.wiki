@@ -2,7 +2,7 @@ Welcome to the reserve-sonic guide developer wiki!
 
 1. Open GitHub Desktop 
 
-2. Go to **dev** branch and click on **Fetch origin**
+2. Go to **dev** branch and click on **Fetch origin** , if pull appears, click it, if not theres no problem.
 
 3. Go to you branch (**FullNameDev**) and click on branch -> Merge into current branch
 

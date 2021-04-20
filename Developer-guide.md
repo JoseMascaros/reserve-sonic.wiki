@@ -1,4 +1,4 @@
-Welcome to the reserve-sonic wiki!
+Welcome to the reserve-sonic guide developer wiki!
 
 1. Open GitHub Desktop 
 

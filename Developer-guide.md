@@ -6,6 +6,8 @@ Welcome to the reserve-sonic guide developer wiki!
 
 3. Go to you branch (**FullNameDev**) and click on branch -> Merge into current branch
 
+4. Select dev and merge.
+
 4. Make your modifications, updates and changes and commit.
 
 5. Repeat step 2 and 3 (If there's some conflicts, let the team know about it) 

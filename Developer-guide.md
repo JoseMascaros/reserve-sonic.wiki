@@ -4,7 +4,7 @@ Welcome to the reserve-sonic wiki!
 
 2. Go to **dev** branch and click on **Fetch origin**
 
-3. Go to you branch (FullNameDev) and click on branch -> Merge into current branch
+3. Go to you branch (**FullNameDev**) and click on branch -> Merge into current branch
 
 4. Make your modifications, updates and changes and commit.
 

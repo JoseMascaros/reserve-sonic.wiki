@@ -16,6 +16,6 @@ Welcome to the reserve-sonic wiki!
 
 8. Click on pull request -> New pull request
 
-9. On base select **dev ** and in compare select your branch (**FullNameDev**)
+9. On base select **dev** and in compare select your branch (**FullNameDev**)
 
 10. Create the merge request.
